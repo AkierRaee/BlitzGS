@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ BlitzGS 🏙️
+# [AAAI27 Oral]⚡ BlitzGS 🏙️
 
 **A distributed 3D Gaussian Splatting framework for fast city-scale reconstruction.**
 
